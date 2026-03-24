@@ -1,0 +1,31 @@
+name: 📓 오늘의 일기
+description: 하루를 기록해보세요
+title: "[DIARY] "
+labels: ["diary"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 📓 오늘의 질문 3가지
+
+  - type: input
+    id: q1
+    attributes:
+      label: 오늘 가장 기억에 남는 일은?
+    validations:
+      required: true
+
+  - type: input
+    id: q2
+    attributes:
+      label: 오늘 기분은 어땠나요?
+    validations:
+      required: true
+
+  - type: textarea
+    id: q3
+    attributes:
+      label: 오늘 나에게 해주고 싶은 말은?
+    validations:
+      required: true
