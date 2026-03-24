@@ -1,0 +1,12 @@
+name: Login
+description: 닉네임 입력
+title: "[LOGIN] "
+
+body:
+  - type: input
+    id: nickname
+    attributes:
+      label: 닉네임
+      placeholder: 닉네임 입력
+    validations:
+      required: true
